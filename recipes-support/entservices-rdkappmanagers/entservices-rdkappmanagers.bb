@@ -12,6 +12,8 @@ SRCREV = "fddd3855de6186bc059e2fe099d810aa5c2c370e"
 #SRCREV = "0d9285bdaa58a78bb38f2387913cdfe8cf6f9531"
 
 SRC_URI = "${CMF_GITHUB_ROOT}/entservices-appmanagers;${CMF_GITHUB_SRC_URI_SUFFIX}"
+FILESEXTRAPATHS:prepend := "${THISDIR}/files:"
+SRC_URI:append = " file://0001-gateway-enable-pic.patch"
 
 #PACKAGE_ARCH = "${MIDDLEWARE_ARCH}"
 TOOLCHAIN = "gcc"
