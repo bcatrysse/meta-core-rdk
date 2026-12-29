@@ -1,6 +1,6 @@
 SUMMARY = "Rialto media IPC (client + server)"
 LICENSE = "Apache-2.0"
-LIC_FILES_CHKSUM = "file://LICENSE;md5=327e572d11c37963726ba0b02d30cf2c"
+LIC_FILES_CHKSUM = "file://LICENSE;md5=b679e934da2525398d071accae36703c"
 
 require rialto_revision.inc
 
