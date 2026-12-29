@@ -41,7 +41,9 @@ SRCREV:pn-entservices-account = "8471e0b2873139bc10b164d68483c29cd0f062c9"
 SRCREV:pn-entservices-systemmode = "b04f47b7f5eee2247f7d5ddfd871238e60396b27"
 SRCREV:pn-entservices-tools = "97e869b9e994081cd49bf7a0fed11069ef9fa382"
 SRCREV:pn-entservices-backupmanager = "ec4e633cf9a84a67c4c5c2fba0918654f32bd74b"
-SRCREV:pn-packager-headers = "ac342de3d3f716291ea9c6b92d670f836ac1e9c7"
+
+SRCREV:pn-packager-headers = "23cdf4b159d6c07213c3cac9dd743b6afd18b74b"
+
 SRCREV:pn-entservices-sharedstorage = "9e09f169d3f09263bb60acf89ce7366a225e5940"
 SRCREV:pn-entservices-usersettings = "a48d847264214d3e010b72acdba473c55c7f1164"
 SRCREV:pn-entservices-runtime = "851bb16d4f4c6890c5a6a879b8586b62c265f09e"
