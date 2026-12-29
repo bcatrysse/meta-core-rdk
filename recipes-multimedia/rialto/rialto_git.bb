@@ -29,7 +29,7 @@ PACKAGES =+ "${PN}-client ${PN}-server ${PN}-servermanager-lib ${PN}-servermanag
 
 # Full set by default; qemuarm keeps server-only (no mongoose) for a slim image.
 PACKAGECONFIG ??= "server servermanager"
-PACKAGECONFIG:qemuall = "server"
+# PACKAGECONFIG:qemuall = "server"
 PACKAGECONFIG[server] = "\
     -DENABLE_SERVER=ON,-DENABLE_SERVER=OFF, \
     wpeframework-clientlibraries gstreamer1.0 gstreamer1.0-plugins-base glib-2.0 \
