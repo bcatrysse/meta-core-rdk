@@ -12,7 +12,7 @@ S = "${WORKDIR}/git"
 
 PV = "5.0.10"
 PR = "r0"
-SRCREV_entservices-apis = "${PV}"
+# SRCREV_entservices-apis = "${PV}"
 
 DEPENDS = "wpeframework wpeframework-tools-native"
 
