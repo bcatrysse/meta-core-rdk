@@ -88,7 +88,7 @@ PREFERRED_VERSION_wpewebkit ?= "2.46.7"
 SRCREV:pn-entservices-rdkappmanagers = "fddd3855de6186bc059e2fe099d810aa5c2c370e"
 SRCREV:pn-entservices-playerinfo = "a000d1e3dd5b264e32180d694e9f376a47b5e9bb"
 SRCREV:pn-entservices-displayinfo = "03d5483c08deaa1dc8959db33111f4dca970b7bb"
-SRCREV:pn-entservices-screencapture = "6d61278c0fba48693ef153f1b2ee243993060716"
+SRCREV:pn-entservices-screencapture = "5f975f401d1ef802ecb3679059daccaf04510dba"
 
 SRCREV:pn-entservices-mediaanddrm = "63614fce9cc0d34cf18942a6062909519c97cf3e"
 

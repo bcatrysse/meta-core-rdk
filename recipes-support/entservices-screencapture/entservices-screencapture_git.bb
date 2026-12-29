@@ -5,7 +5,7 @@ SECTION = "plugins"
 LICENSE = "Apache-2.0"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=7df5a8706277b586ca000838046993d1"
 
-PV = "1.1.5"
+PV = "1.1.8"
 
 SRC_URI = "${CORE_GITHUB_ROOT}/entservices-screencapture;${CORE_GITHUB_SRC_URI_SUFFIX}"
 S = "${WORKDIR}/git"
