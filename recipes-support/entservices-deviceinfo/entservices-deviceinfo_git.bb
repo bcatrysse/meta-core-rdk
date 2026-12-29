@@ -5,7 +5,7 @@ SECTION = "plugins"
 LICENSE = "Apache-2.0"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=34aa8e5c0a5ec9c81c534b40fb21b5b6"
 
-PV = "1.1.7"
+PV = "2.0.2"
 
 SRC_URI = "${CORE_GITHUB_ROOT}/entservices-deviceinfo;${CORE_GITHUB_SRC_URI_SUFFIX}"
 S = "${WORKDIR}/git"
