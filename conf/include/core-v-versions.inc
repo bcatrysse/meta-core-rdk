@@ -72,6 +72,8 @@ SRCREV:pn-libchronyctl = "cb3c153dcc0919dd680adb496ea3897541aea7c7"
 SRCREV:pn-systimemgrfactory = "1bf386d4806baec8b6ceeed17288ccf1a22c74a3"
 SRCREV:pn-systimemgr = "1bf386d4806baec8b6ceeed17288ccf1a22c74a3"
 
+SRCREV:pn-packager-lisa = "e7f44c701d6d218178727adb0e88af75df1c4286"
+
 SRCREV_westeros:pn-westeros = "f2c5d04631ef0ca5f13a647404a3cc89528fc81c"
 SRCREV_westeros:pn-westeros-simplebuffer = "f2c5d04631ef0ca5f13a647404a3cc89528fc81c"
 SRCREV_westeros:pn-westeros-simpleshell = "f2c5d04631ef0ca5f13a647404a3cc89528fc81c"
