@@ -8,11 +8,14 @@ PR = "r0"
 S = "${WORKDIR}/git"
 inherit cmake pkgconfig
 
-SRCREV = "0d9285bdaa58a78bb38f2387913cdfe8cf6f9531"
+SRC_URI = "git://github.com/rdkcentral/entservices-appmanagers.git;protocol=https;branch=main;tag=1.4.0.2"
 
-SRC_URI = "${CMF_GITHUB_ROOT}/entservices-appmanagers;${CMF_GITHUB_SRC_URI_SUFFIX}"
+SRCREV = "9940a43d1b755a2b935c80823f2a29574fdbd987"
+#SRCREV = "0d9285bdaa58a78bb38f2387913cdfe8cf6f9531"
 
-PACKAGE_ARCH = "${MIDDLEWARE_ARCH}"
+#SRC_URI = "${CMF_GITHUB_ROOT}/entservices-appmanagers;${CMF_GITHUB_SRC_URI_SUFFIX}"
+
+#PACKAGE_ARCH = "${MIDDLEWARE_ARCH}"
 TOOLCHAIN = "gcc"
 DISTRO_FEATURES_CHECK = "wpe_r4_4 wpe_r4"
 EXTRA_OECMAKE += "${@bb.utils.contains_any('DISTRO_FEATURES', '${DISTRO_FEATURES_CHECK}', ' -DUSE_THUNDER_R4=ON', '', d)}"

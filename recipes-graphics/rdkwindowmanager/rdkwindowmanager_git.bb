@@ -4,7 +4,10 @@ HOMEPAGE = "https://github.com/rdkcentral/rdk-window-manager"
 LICENSE = "Apache-2.0"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=5a302d945c4b4ee2960872c471d41400"
 
-PV = "1.4.0"
+PV = "1.7.1"
+PR = "r0"
+
+SRCREV = "c5f9e8fc0a6294585d1dfa69c450804f4aeb5e3b"
 
 SRC_URI = "${CORE_GITHUB_ROOT}/rdk-window-manager;${CORE_GITHUB_SRC_URI_SUFFIX}"
 S = "${WORKDIR}/git"

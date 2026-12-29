@@ -79,13 +79,8 @@ RDEPENDS:${PN} = " \
     westeros-simpleshell \
     westeros-soc-drm \
     westeros \
-    libwpe \
-    wpewebkit \
-    wpewebkit-minibrowser \
-    wpe-demo-browser \
-    wpebackend-fdo \
     liberation-fonts \
-    entservices-appmanagers \
+    entservices-rdkappmanagers \
     entservices-playerinfo \
     entservices-displayinfo \
     entservices-screencapture \
