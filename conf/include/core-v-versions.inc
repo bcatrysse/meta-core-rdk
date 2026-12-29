@@ -85,7 +85,7 @@ PREFERRED_VERSION_libwpe ?= "1.16.2"
 PREFERRED_VERSION_wpebackend-fdo ?= "1.14.3"
 PREFERRED_VERSION_wpewebkit ?= "2.46.7"
 
-SRCREV:pn-entservices-rdkappmanagers = "9940a43d1b755a2b935c80823f2a29574fdbd987"
+SRCREV:pn-entservices-rdkappmanagers = "fddd3855de6186bc059e2fe099d810aa5c2c370e"
 SRCREV:pn-entservices-playerinfo = "a000d1e3dd5b264e32180d694e9f376a47b5e9bb"
 SRCREV:pn-entservices-displayinfo = "03d5483c08deaa1dc8959db33111f4dca970b7bb"
 SRCREV:pn-entservices-screencapture = "6d61278c0fba48693ef153f1b2ee243993060716"

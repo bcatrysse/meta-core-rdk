@@ -2,18 +2,16 @@ SUMMARY = "ENTServices appmanagers plugin"
 LICENSE = "Apache-2.0"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=e78363a23fa72036998d7f40b889d209"
 
-PV = "1.4.0.0"
+PV = "1.4.0.1"
 PR = "r0"
 
 S = "${WORKDIR}/git"
 inherit cmake pkgconfig
 
-SRC_URI = "git://github.com/rdkcentral/entservices-appmanagers.git;protocol=https;branch=main;tag=1.4.0.2"
-
-SRCREV = "9940a43d1b755a2b935c80823f2a29574fdbd987"
+SRCREV = "fddd3855de6186bc059e2fe099d810aa5c2c370e"
 #SRCREV = "0d9285bdaa58a78bb38f2387913cdfe8cf6f9531"
 
-#SRC_URI = "${CMF_GITHUB_ROOT}/entservices-appmanagers;${CMF_GITHUB_SRC_URI_SUFFIX}"
+SRC_URI = "${CMF_GITHUB_ROOT}/entservices-appmanagers;${CMF_GITHUB_SRC_URI_SUFFIX}"
 
 #PACKAGE_ARCH = "${MIDDLEWARE_ARCH}"
 TOOLCHAIN = "gcc"

@@ -6,7 +6,8 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=175792518e4ac015ab6696d16c4f607e"
 
 PV = "2.0.3"
 PR = "r0"
-PACKAGE_ARCH = "${MIDDLEWARE_ARCH}"
+
+# PACKAGE_ARCH = "${MIDDLEWARE_ARCH}"
 
 PROVIDES = "virtual/libpackage"
 RPROVIDES:${PN} = "virtual/libpackage"
