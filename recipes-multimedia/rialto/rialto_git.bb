@@ -14,7 +14,7 @@ SRC_URI = "${CORE_GITHUB_ROOT}/rialto;${CORE_GITHUB_SRC_URI_SUFFIX} \
 
 DEPENDS = "openssl jsoncpp protobuf protobuf-native \
            virtual/vendor-rdk-gstreamer-utils-platform \
-           opencdm-stub"
+           yaml-cpp opencdm-stub"
 
 S = "${WORKDIR}/git"
 
