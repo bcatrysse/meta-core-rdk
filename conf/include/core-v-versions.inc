@@ -23,7 +23,7 @@ SRCREV:pn-wpeframework-tools = "cf40bf92f37bdf93e775b98ee77332db7e5e36d0"
 SRCREV:pn-wpeframework-tools-native = "cf40bf92f37bdf93e775b98ee77332db7e5e36d0"
 SRCREV:pn-wpeframework = "7c33637bdfd36109ffb556da4e9b58d1443ebd69"
 SRCREV:pn-wpeframework-ui = "e1e4255a458b6b913c6d97f33f57ca0f34029488"
-# SRCREV:pn-entservices-apis = "6cb6f39498518849a8b5df6f7a12f751f48776f3"
+SRCREV:pn-entservices-apis = "99d086716de15805e183041308d446eff5ab3c04"
 
 SRCREV:pn-memcr = "e58cf09b092b5e269acb5e8a3aa311b6d748bfe0"
 SRCREV:pn-packagemanager = "38729b8edfc3ddaba0b3625c19bcd2dd1a05b027"
