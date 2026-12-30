@@ -72,7 +72,7 @@ PACKAGECONFIG ?= " telemetrysupport \
     ${PKG_SPECIFIER_SUPPORT} \
 "
 
-inherit features_check
+# inherit features_check
 EXTRA_OECMAKE += "${@bb.utils.contains('DISTRO_FEATURES', 'disable_security_agent', ' -DENABLE_SECURITY_AGENT=OFF ', '  ', d)}"
 
 EXTRA_OECMAKE += "${@bb.utils.contains('DISTRO_FEATURES', 'resource-monitor', ' -DAPP_MANAGER_RESOURCE_MONITOR=ON ', ' -DAPP_MANAGER_RESOURCE_MONITOR=OFF ', d)}"
